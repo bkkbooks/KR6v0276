@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0276/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 陳神忻七十二人等造石室記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0071.xml
+    old_id: I01n0071
+hash: sha256:5aa2b122f65dbdce74238281c23999a9a32fb9b2996a1f99a979968ac46adebe

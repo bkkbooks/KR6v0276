@@ -1,0 +1,58 @@
+canonical_identifier: bkk:krp/KR6v0276/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0276/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 陳神忻七十二人等造石室記
+  identifiers:
+    krp: KR6v0276
+    cbeta: I01n0071
+    cbeta_old_id: I01n0071
+    authorityid: CA0008206
+    json_key: I0071
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0071.xml
+    old_id: I01n0071
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0276_000-I.yaml, hash: 'sha256:5aa2b122f65dbdce74238281c23999a9a32fb9b2996a1f99a979968ac46adebe'}
+  - {seq: 1, filename: KR6v0276_001-I.yaml, hash: 'sha256:88c735dfd1a28d1fbd204dddb24185a783bb6af99d79fd6209faa4cf17621dbe'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0276_000-I.markers.yaml, hash: 'sha256:b94670135964e3a20d3b796868548ae3f3e02440cbad317e8036b7dee76e9c53'}
+  - {seq: 1, role: markers, filename: assets/KR6v0276_001-I.markers.yaml, hash: 'sha256:c53421f2fc8687ef76b6da5d6991d1c54f5ff6a6d06842e8b29ee3611bad9fd8'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0276_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 562
+  label: 陳神忻七十二人等造石室記
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0276_I_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 之一　碑陽
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0276_I_001-mulu-2
+    span:
+    - body
+    - 207
+    - 207
+  label: 之二　碑陰
+  type: mulu
+  level: 1
+hash: sha256:47ca220ce426b517ec18d6005e01b385ceb61d517144049c4fb3c288765b86c4
