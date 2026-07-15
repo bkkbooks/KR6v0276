@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0276/v1
 canonical_location: https://kanripo.org/bkk/KR6v0276/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 陳神忻七十二人等造石室記
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0276_000.yaml, hash: 'sha256:5aa2b122f65dbdce74238281c23999a9a32fb9b2996a1f99a979968ac46adebe'}
-  - {seq: 1, filename: KR6v0276_001.yaml, hash: 'sha256:88c735dfd1a28d1fbd204dddb24185a783bb6af99d79fd6209faa4cf17621dbe'}
+  - {seq: 1, filename: KR6v0276_001.yaml, hash: 'sha256:6532d1bdde8a30f6a94b1e1aaa03079064080c2ac62b4ee0ead25d75efcd4c44'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0276_000.markers.yaml, hash: 'sha256:a4f8a0579e5fc60bfdd8e2f66f876e638c6ebea1c8796b27f0b3ecbbd86657b1'}
-  - {seq: 1, role: markers, filename: assets/KR6v0276_001.markers.yaml, hash: 'sha256:10a3427e51e87854a7e4b1643bccf40216588230fe6aeaa4f45fa456ecad839e'}
+  - {seq: 1, role: markers, filename: assets/KR6v0276_001.markers.yaml, hash: 'sha256:7467169c7d6922603331500412e2a088c1e7d17c2153c2123b5ce5c52f78df2c'}
 table_of_contents:
 - ref:
     seq: 1
@@ -57,4 +57,7 @@ table_of_contents:
   label: 之二　碑陰
   type: mulu
   level: 1
-hash: sha256:b60a48fd62af41e5f79499969fb98f1f0cff993f78804534db543e11686610d2
+hash: sha256:511ed1449bf3bec430b6ceff30d5a43d38d8e02005e749f0c63c262de25a3d28
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
